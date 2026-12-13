@@ -1,0 +1,13 @@
+norma,pilar,requisito,dato_requerido,estado_ejemplo
+S1,Gobernanza,Describir la supervisión de riesgos y oportunidades de sostenibilidad por el órgano de gobierno,Responsable y frecuencia de revisión,pendiente
+S1,Estrategia,Describir riesgos y oportunidades de sostenibilidad que afectan al negocio,Lista de riesgos y oportunidades con horizonte temporal,pendiente
+S1,Gestión de riesgos,Describir cómo se identifican y gestionan los riesgos de sostenibilidad,Proceso de identificación y responsables,pendiente
+S1,Métricas y objetivos,Revelar métricas y objetivos utilizados para gestionar riesgos y oportunidades,Indicadores y metas con año base,pendiente
+S2,Gobernanza,Describir la supervisión de los riesgos y oportunidades climáticos,Responsable y frecuencia de revisión climática,pendiente
+S2,Estrategia,"Describir riesgos y oportunidades climáticos a corto, medio y largo plazo","Análisis de riesgos físicos y de transición",pendiente
+S2,Estrategia,Describir resiliencia de la estrategia mediante análisis de escenarios,Escenarios utilizados y supuestos,pendiente
+S2,Gestión de riesgos,Describir procesos para identificar y gestionar riesgos climáticos,Proceso documentado,pendiente
+S2,Métricas y objetivos,Emisiones de alcance 1 (directas),Consumos de combustible y gases refrigerantes,calculable
+S2,Métricas y objetivos,Emisiones de alcance 2 (energía comprada),Consumo eléctrico y factor de emisión de la red,calculable
+S2,Métricas y objetivos,Emisiones de alcance 3 (cadena de valor),Categorías relevantes y método de cálculo,pendiente
+S2,Métricas y objetivos,Objetivos de emisiones y progreso frente al año base,Año base y meta,pendiente
